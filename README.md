@@ -1,5 +1,7 @@
 🎮 Sudamble Game
+
 Sudamble is a Python-based game project that uses a separate application and model structure. The project is organized into two main Python files: one for the game application and another for the game model.
+
 📁 Project Structure
 Sudamble-Game/
 - sudamble_app.py
